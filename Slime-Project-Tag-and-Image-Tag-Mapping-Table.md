@@ -42,7 +42,7 @@ Supposing we want to deploy slime-boot, according to the two tables below, the n
 | v0.2.3-5bf313f       |                    |                   |                  |                  | 1.7.0 | globalPilot-7.0-v0.0.3-713c611962 | 2021-10-18 |
 | v0.3.7-1941e85 | v0.1.1-6a9f66c | v0.1.1-4df8aa0 | v0.1.0-fc92dd9 |  |  |  | 2021-12-01 |
 | v0.3.8-c8a453d | v0.2.0-1b93bf7 |                   |                  | v0.2.0-1b93bf7 |  |                 | 2021-12-30 |
-|                      |                    |                   |                  |                  |                  |                 |            |
+| v0.3.12_linux_amd64 | v0.2.2_linux_amd64 |                   |                  |                  |                  |                 | 2022-03-22 |
 |                      |                    |                   |                  |                  |                  |                 |            |
 |                      |                    |                   |                  |                  |                  |                 |            |
 
