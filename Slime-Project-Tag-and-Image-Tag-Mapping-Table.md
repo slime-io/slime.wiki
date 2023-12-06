@@ -48,3 +48,5 @@ Supposing we want to deploy slime-boot, according to the two tables below, the n
 | v0.6.0_linux_amd64 | v0.6.0_linux_amd64 | v0.6.0_linux_amd64 | v0.6.0_linux_amd64 | v0.6.0_linux_amd64 | v0.6.0_linux_amd64 | | | 2022-12-30 |
 | v0.7.0 | v0.7.0 | v0.7.0 | v0.7.0 | v0.7.0 | v0.7.0 | | | 2023-3月底发布 |
 
+
+此后所有镜像版本同[releases](https://github.com/slime-io/slime/releases)
